@@ -1,0 +1,16 @@
+
+    Results on Choppy (Mean Rev) Test Data:
+    Baseline (Lazy) Accuracy: 0.9455
+    Model Accuracy: 0.9419
+    Precision (Hit Rate): 0.1197
+    Classification Report:
+                  precision    recall  f1-score   support
+
+           0       0.95      1.00      0.97     52595
+           1       0.12      0.01      0.02      3033
+
+    accuracy                           0.94     55628
+   macro avg       0.53      0.50      0.49     55628
+weighted avg       0.90      0.94      0.92     55628
+
+    

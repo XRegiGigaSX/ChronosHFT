@@ -1,0 +1,16 @@
+
+    Results on Trending Test Data:
+    Baseline (Lazy) Accuracy: 0.9192
+    Model Accuracy: 0.7900
+    Precision (Hit Rate): 0.1487
+    Classification Report:
+                  precision    recall  f1-score   support
+
+           0       0.93      0.83      0.88     34251
+           1       0.15      0.34      0.21      3010
+
+    accuracy                           0.79     37261
+   macro avg       0.54      0.58      0.54     37261
+weighted avg       0.87      0.79      0.82     37261
+
+    
